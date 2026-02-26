@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "com.pianistwb.tallertrees.mixin",
+	"combatibilityLevel": "JAVA_17",
+	"refmap": "tallertrees.refmap.json",
+	"mixins": [
+		"MixinTrunkPlacer"
+	],
+	"client": [
+	],
+	"minVersion": "0.8"
+}
