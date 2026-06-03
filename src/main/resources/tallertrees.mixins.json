@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "com.pianistwb.tallertrees.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+  		"MixinTrunkPlacer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
