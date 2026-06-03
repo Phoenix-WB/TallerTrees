@@ -14,6 +14,12 @@ import net.minecraft.world.level.levelgen.feature.trunkplacers.TrunkPlacer;
 public class MixinTrunkPlacer {
 	@Inject(at = @At("TAIL"), method = "Lnet/minecraft/world/level/levelgen/feature/trunkplacers/TrunkPlacer;getTreeHeight(Lnet/minecraft/util/RandomSource;)I", cancellable = true)
 	private void getTreeHeight(RandomSource random, CallbackInfoReturnable<Integer> callback) {
-		callback.setReturnValue(callback.getReturnValueI() + TreeConfig.treeHeight);
+		int originalTreeHeight = callback.getReturnValueI();
+		
+		if(originalTreeHeight <= 2) {
+			return;
+		}
+		
+		callback.setReturnValue(originalTreeHeight + TreeConfig.treeHeight);
 	}
 }
