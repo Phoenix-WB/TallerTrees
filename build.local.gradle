@@ -1,0 +1,5 @@
+eclipse {
+	jdt {
+		javaRuntimeName = "jdk-21.0.4+7"
+	}
+}

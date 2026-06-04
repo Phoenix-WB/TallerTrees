@@ -124,3 +124,8 @@ idea {
         downloadJavadoc = true
     }
 }
+
+def localBuild = file('build.local.gradle')
+if(System.properties.containsKey('eclipse.launcher') && localBuild.exists()) {
+	apply from: localBuild
+}
