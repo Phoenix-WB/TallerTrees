@@ -10,6 +10,6 @@ public class TallerTrees {
     public static final String MODID = "tallertrees";
 
     public TallerTrees(IEventBus modEventBus, ModContainer modContainer) {
-        modContainer.registerConfig(ModConfig.Type.COMMON, TreeConfig.SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, TreeConfig.SPEC);
     }
 }
